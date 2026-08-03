@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement for OfferZone
+title: "[Feature]: "
+labels: [enhancement, needs-triage]
+body:
+  - type: checkboxes
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions for similar requests.
+          required: true
+  - type: textarea
+    attributes:
+      label: Problem or opportunity
+      description: What user need or limitation should this address?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you would like.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Primary audience
+      options:
+        - Customers
+        - Shop owners
+        - Administrators
+        - Contributors or deployers
+        - Multiple audiences
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternatives and additional context
+      description: Describe alternatives, trade-offs, mockups, or examples.

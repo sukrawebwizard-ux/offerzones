@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build and coverage output
+dist/
+dist-ssr/
+coverage/
+
+# Logs and runtime artifacts
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local environment files (commit only the example)
+.env
+.env.*
+!.env.example
+*.local
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# Browser automation profiles and artifacts
+.chrome-*/
+playwright-report/
+test-results/
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tool caches
+.eslintcache
